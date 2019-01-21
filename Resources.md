@@ -3,10 +3,11 @@
 * [臺灣閩南語常用詞辭典](https://twblg.dict.edu.tw/holodict_new/index.html) From the Taiwanese Ministry of Education.
 * [台文/華文線頂辭典](http://210.240.194.97/ungian/soannteng/chil/Taihoa.asp) Taiwanese/Mandarin to Taiwanese/Mandarin, includes romanization and concordance.
 * [Maryknoll Taiwanese Dictionary](http://www.taiwanesedictionary.org)
+* [Taiwanese-English Dictionary](http://learntaiwanese.org/MTLtoolbox/TEdict.php) uses MTL
 
 # Videos
 
-* [Anyong teaches Taiwanese](https://www.youtube.com/channel/UC8Bj1AnLs3na054bM37BTNg/videos) YouTube series including some systematic beginner lessons on phonetics.
+* [Anyong teaches Taiwanese](https://www.youtube.com/channel/UC8Bj1AnLs3na054bM37BTNg/videos) YouTube series including some systematic beginner lessons on phonetics. This is a pretty good first introduction to POJ, including tones and tone sandhi.
 
 # Reading
 
@@ -14,6 +15,7 @@
 
 # Lessons
 
+* [learntaiwanese.org](http://learntaiwanese.org/) Textbook-like content, uses MTL
 * [List of lessons (doc/pdf/odt) on specific vocab in Chinese. Ministry of Education](https://twblg.dict.edu.tw/holodict_new/download_5.jsp)
 
 # More links
