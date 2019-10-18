@@ -1,10 +1,21 @@
+
 # Dictionaries
 
-* [MoEDict](https://www.moedict.tw) -> switch to 臺語
-* [臺灣閩南語常用詞辭典](https://twblg.dict.edu.tw/holodict_new/index.html) From the Taiwanese Ministry of Education. 
+* [MoEDict.tw](https://www.moedict.tw) -> switch to 臺語
+* [臺灣閩南語常用詞辭典](https://twblg.dict.edu.tw/holodict_new/index.html) (dead link) From the Taiwanese Ministry of Education, presumably replaced by moedict.tw
 * [台文/華文線頂辭典](http://210.240.194.97/ungian/soannteng/chil/Taihoa.asp) Taiwanese/Mandarin to Taiwanese/Mandarin, includes romanization and concordance.
 * [Maryknoll Taiwanese Dictionary](http://www.taiwanesedictionary.org)
 * [Taiwanese-English Dictionary](http://learntaiwanese.org/MTLtoolbox/TEdict.php) uses MTL
+* [Pleco user dictionary of the MOE dictionary](https://github.com/alexhk90/Pleco-User-Dictionaries/tree/master/MoE-Minnan) and [thread](https://plecoforums.com/threads/moe-minnan-and-hakka-dictionaries.4938/)
+
+# Books
+
+* [Taiwanese Grammar: A Concise Reference](https://www.amazon.com/Taiwanese-Grammar-Reference-Philip-Lin/dp/0996398201) by Philip Lin, one of the hosts of Bite Size Taiwanese
+* [Spoken Taiwanese](https://www.amazon.com/Spoken-Taiwanese-Nicholas-C-Bodman/dp/0879504609/ref=pd_sbs_14_img_0/136-2798039-3201040?_encoding=UTF8&pd_rd_i=0879504609&pd_rd_r=aab72934-96be-45b4-bd49-278793b37d18&pd_rd_w=63GS2&pd_rd_wg=YjJm7&pf_rd_p=5cfcfe89-300f-47d2-b1ad-a4e27203a02a&pf_rd_r=RDB0P5JY76WXHXDX0ZZ2&psc=1&refRID=RDB0P5JY76WXHXDX0ZZ2)
+
+# Podcasts
+
+* [Bite Size Taiwanese](https://bitesizetaiwanese.com/)
 
 # Videos
 
