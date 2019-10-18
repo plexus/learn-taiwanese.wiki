@@ -1,6 +1,7 @@
 # Dictionaries
 
-* [臺灣閩南語常用詞辭典](https://twblg.dict.edu.tw/holodict_new/index.html) From the Taiwanese Ministry of Education.
+* [MoEDict](https://www.moedict.tw) -> switch to 臺語
+* [臺灣閩南語常用詞辭典](https://twblg.dict.edu.tw/holodict_new/index.html) From the Taiwanese Ministry of Education. 
 * [台文/華文線頂辭典](http://210.240.194.97/ungian/soannteng/chil/Taihoa.asp) Taiwanese/Mandarin to Taiwanese/Mandarin, includes romanization and concordance.
 * [Maryknoll Taiwanese Dictionary](http://www.taiwanesedictionary.org)
 * [Taiwanese-English Dictionary](http://learntaiwanese.org/MTLtoolbox/TEdict.php) uses MTL
