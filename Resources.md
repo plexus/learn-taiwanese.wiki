@@ -23,3 +23,7 @@
 
 * [List of Minnan related links from the Taiwanese Ministry of Education](http://depart.moe.edu.tw/ED2400/Content_List.aspx?n=B5380BE214F1471A)
 * [Awesome Hokchew](https://github.com/ztl8702/awesome-hokchew)
+
+# Data
+
+* [g0V/moedict-data-twblg](https://github.com/g0v/moedict-data-twblg) Dictionary data from the MoE
